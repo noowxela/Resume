@@ -1,0 +1,12 @@
+{
+  "app": "Resume",
+  "tools": [
+    "python3",
+    "pdfinfo",
+    "pdftoppm"
+  ],
+  "requiredFiles": [
+    "README.md"
+  ],
+  "check": "python3 scripts/check-resume.py"
+}
